@@ -1,0 +1,57 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Style cho chế độ tối (Màu sắc mặc định khi có class 'dark' trên <html>) */
+.dark body {
+    background-color: #1a1a2e; /* Nền tối */
+    color: #e4e4f0; /* Chữ sáng */
+}
+.dark .card {
+    background-color: #2c2c54;
+}
+.dark .navbar {
+    background-color: #16162d;
+}
+.dark .footer {
+    background-color: #16162d;
+}
+
+/* Style riêng cho các mục CV */
+.cv-item {
+    border-left: 3px solid #10b981;
+    padding-left: 1rem;
+}
+
+/* 🔆 Làm sáng nền phần “Hồ Sơ Chi Tiết (CV)” */
+.cv-section {
+    background-color: #f8fafc; /* Nền sáng hơn */
+    color: #111827; /* Chữ tối hơn để dễ đọc trên nền sáng */
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+/* Khi ở chế độ tối mà vẫn muốn phần CV sáng hơn một chút */
+.dark .cv-section {
+    background-color: #2d2d44; /* sáng hơn phần nền body */
+    color: #f3f4f6;
+}
+
+/* Animation cho Pikachu card */
+@keyframes bounce-y {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+.animate-bounce-y {
+    animation: bounce-y 1.5s infinite;
+}
+
+/* Custom weather icon styling */
+.weather-icon {
+    display: inline-block;
+    width: 48px;
+    height: 48px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+}

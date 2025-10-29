@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Cá Nhân - Phạm Bùi Quốc Thắng</title>
+    <!-- Tải Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình Tailwind và Font Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#3b82f6', // Màu xanh dương
+                        'secondary': '#10b981', // Màu xanh lá cây
+                        'poke-yellow': '#fcd3d9', // Màu vàng Pikachu
+                        'currency-green': '#34d399', // Màu xanh lá cây nhạt cho tiền tệ
+                        'hcmus-blue': '#1e40af', // Màu xanh đậm đặc trưng (Màu chủ đạo logo)
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Tải Font Inter từ Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Liên kết đến tệp CSS tùy chỉnh -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#F5F3E7] text-gray-800 font-sans transition-colors duration-300">
+
+
+
+
+
+    
+    <!-- Nội dung chính -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Phần 1: Giới Thiệu Ngắn (Hero Section) -->
+        <section id="hero" class="flex flex-col md:flex-row items-center justify-between gap-12 pt-16 pb-24 min-h-screen">
+            <!-- Văn bản -->
+            <div class="md:w-1/2">
+                <p class="text-xl text-secondary font-semibold mb-3 animate-pulse">Xin chào, tôi là</p>
+                <h1 class="text-6xl sm:text-7xl font-extrabold leading-tight mb-4">
+                    <span class="text-primary">PHẠM BÙI QUỐC THẮNG</span>
+                </h1>
+                <h2 class="text-3xl sm:text-4xl font-light text-gray-300 mb-6">
+                    Sinh viên năm 4  Đại học Khoa học Tự nhiên - Công nghệ Vật Lý Điện tử và Tin học
+                </h2>
+                <p class="text-lg text-gray-400 mb-2 max-w-lg">
+                    <span class="font-medium text-primary">Email:</span> mrwilliam2501@gmail.com
+                </p>
+                <p class="text-lg text-gray-400 mb-8 max-w-lg">
+                    <span class="font-medium text-primary">Địa chỉ:</span> Quận 7- Thành Phố Hồ Chí Minh
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#ho-so" class="px-6 py-3 bg-primary text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                        Xem Hồ Sơ (CV)
+                    </a>
+                    <a href="#lien-he" class="px-6 py-3 border border-primary text-primary font-semibold rounded-lg shadow-md hover:bg-blue-50 transition duration-300 dark:hover:bg-gray-700">
+                        Liên Hệ
+                    </a>
+                </div>
+            </div>
+
+           <!-- Ảnh đại diện và Social Icons -->
+<div class="md:w-1/2 flex flex-col items-center justify-center mt-10 md:mt-0">
+    
+    <!-- Khối Ảnh Đại diện (Tách biệt khỏi Icons) -->
+    <div class="relative w-72 h-72 sm:w-96 sm:h-96">
+        <!-- Vòng tròn trang trí -->
+        <div class="absolute inset-0 border-4 border-primary rounded-full transform rotate-45 animate-spin-slow opacity-10"></div>
+        
+        <!-- Ảnh đại diện mới (anime từ link bạn gửi) -->
+        <img 
+            class="w-full h-full object-cover rounded-full shadow-2xl border-4 border-white dark:border-gray-800 transition duration-300" 
+            src="https://media.pixverse.ai/pixverse%2Fi2i%2Fori%2F2dd64834-df93-4140-9604-80e121bd7198.jpg" 
+            alt="Ảnh đại diện phong cách anime hoàng hôn"
+            onerror="this.onerror=null; this.src='https://via.placeholder.com/400x400.png?text=Avatar+Anime';"
+        >
+    </div>
+</div>
+
+                <!-- THÊM LINK FACEBOOK VÀ GITHUB (Tách biệt và căn giữa) -->
+                <div class="flex space-x-6 mt-6"> <!-- Thêm mt-6 để tạo khoảng cách rõ ràng với ảnh -->
+                    <!-- Link Facebook -->
+                    <a href="https://www.facebook.com/quocthang.pham.5477" target="_blank" class="text-gray-400 hover:text-blue-500 transition duration-300 transform hover:scale-110" title="Facebook Profile">
+                        <!-- Facebook SVG Icon -->
+                        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22.675 0h-21.35C.593 0 0 .593 0 1.325v21.35C0 23.407.593 24 1.325 24h11.458v-9.358H9.425V11.23h3.358V8.406c0-3.324 1.986-5.18 5.045-5.18 1.45 0 2.76.108 3.132.157v3.52l-2.083.003c-1.637 0-1.956.777-1.956 1.916v2.502h4.09l-.532 4.09H17.06V24h5.615c.732 0 1.325-.593 1.325-1.325V1.325c0-.732-.593-1.325-1.325-1.325z"/>
+                        </svg>
+                    </a>
+                    
+                    <!-- Link GitHub -->
+                    <a href="https://github.com/john25012004-gif" target="_blank" class="text-gray-400 hover:text-white transition duration-300 transform hover:scale-110" title="GitHub Profile">
+                        <!-- GitHub SVG Icon -->
+                        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.042-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.388-1.332-1.755-1.332-1.755-1.087-.74.084-.725.084-.725 1.205.084 1.838 1.238 1.838 1.238 1.07 1.835 2.809 1.305 3.495.998.108-.778.418-1.305.762-1.604-2.665-.305-5.466-1.334-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.535-1.52.14-3.179 0 0 1.008-.323 3.301 1.23a11.517 11.517 0 016 0c2.293-1.553 3.3-1.23 3.3-1.23.675 1.66.276 2.877.14 3.179.77.84 1.235 1.91 1.235 3.22 0 4.606-2.805 5.62-5.474 5.923.43.37.823 1.107.823 2.222 0 1.605-.015 2.895-.015 3.285 0 .322.21.69.825.575C20.565 22.094 24 17.59 24 12.297c0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🔹 Phần Giới Thiệu Chung -->
+<section id="gioi-thieu" class="my-16">
+  <!-- Tiêu đề chính -->
+  <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+    <button class="bg-yellow-400 text-black font-bold px-8 py-3 rounded-lg shadow-lg 
+                   transition duration-300 hover:shadow-yellow-400/70 hover:shadow-[0_0_20px_#FFD700] hover:scale-105">
+      Giới Thiệu Chung
+    </button>
+  </h2>
+
+  <!-- Nội dung Giới Thiệu (ẩn mặc định) -->
+  <div class="content-section hidden bg-white dark:bg-[#2d2d44] dark:text-gray-100 
+              p-6 rounded-2xl shadow-lg max-w-3xl mx-auto transition duration-300">
+
+    <!-- Mục Tiêu Cá Nhân -->
+    <h3 class="text-xl font-semibold text-blue-600 dark:text-blue-400 mb-2">
+      Mục Tiêu Cá Nhân
+    </h3>
+    <p class="mb-6">
+      Hướng đến việc phát triển bản thân không ngừng học hỏi để trở thành lập trình viên giỏi.
+    </p>
+
+    <!-- Sở Thích -->
+    <h3 class="text-xl font-semibold text-blue-600 dark:text-blue-400 mb-2">
+      Sở Thích
+    </h3>
+    <div class="flex gap-2">
+      <span class="bg-green-100 dark:bg-green-700 dark:text-white text-green-800 px-3 py-1 rounded-full text-sm">
+        Chơi mô hình
+      </span>
+      <span class="bg-green-100 dark:bg-green-700 dark:text-white text-green-800 px-3 py-1 rounded-full text-sm">
+        Xem phim
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- 🔸 Script xử lý hiện/ẩn khi nhấn nút -->
+<script>
+  document.querySelectorAll('h2 button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const content = btn.closest('section').querySelector('.content-section');
+      if (content) {
+        content.classList.toggle('hidden');
+      }
+    });
+  });
+</script>
+
+
+       <!-- PHẦN 3: HỒ SƠ CHI TIẾT (CV) -->
+<section id="ho-so" class="py-20 bg-gray-100 dark:bg-[#000000] rounded-xl text-yellow-400">
+    <h2 class="text-4xl font-bold text-center mb-12 border-b-4 border-primary inline-block pb-2 text-yellow-400">
+        Hồ Sơ Chi Tiết (CV)
+    </h2>
+    
+    <div class="card p-8 rounded-xl shadow-lg transition-colors duration-300 max-w-4xl mx-auto">
+        
+        <!-- 1. TRÌNH ĐỘ HỌC VẤN -->
+        <div class="mb-10">
+            <h3 class="text-3xl font-bold text-primary mb-4 border-b pb-2">TRÌNH ĐỘ HỌC VẤN</h3>
+            
+            <div class="flex items-start gap-6">
+                <div class="flex-shrink-0 w-24 h-24 rounded-lg bg-hcmus-blue shadow-xl overflow-hidden">
+                    <img src="https://images.squarespace-cdn.com/content/v1/5930dc9237c5817c00b10842/1607929454387-Z64LGZAMXVUKBRXCGC0X/35189853_2076230709311065_3947220011839389696_o.png?format=500w" 
+                         alt="Logo HCMUS Placeholder"
+                         class="w-full h-full object-cover p-2">
+                </div>
+                
+                <div class="cv-item flex-grow text-yellow-400">
+                    <p class="text-xl font-semibold text-yellow-400">Đại học Khoa học Tự nhiên, ĐHQG-HCM</p>
+                    <p class="text-lg text-yellow-400">Sinh viên năm 4</p>
+                    <p class="text-md text-yellow-400">Chuyên ngành: Công nghệ Vật Lý Điện tử và Tin học</p>
+                    <p class="text-md text-yellow-400">Dự kiến tốt nghiệp: Tháng 10/2026</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. KỸ NĂNG -->
+        <div class="mb-10 text-yellow-400">
+            <h3 class="text-3xl font-bold text-primary mb-4 border-b pb-2">KỸ NĂNG</h3>
+            <ul class="list-disc list-inside space-y-2 pl-4 text-lg">
+                <li class="cv-item text-yellow-400">Khả năng làm việc nhóm tốt</li>
+                <li class="cv-item text-yellow-400">Kỹ năng phân tích, quản lý thời gian hiệu quả</li>
+                <li class="cv-item text-yellow-400">Sử dụng tốt các công cụ văn phòng: Word, Excel</li>
+                <li class="cv-item text-yellow-400">
+                    Ngôn ngữ lập trình và công cụ: 
+                    <span class="font-medium text-secondary">C++, Python, Proteus, Arduino, C</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 3. ĐỒ ÁN THAM GIA -->
+        <div class="mb-10 text-yellow-400">
+            <h3 class="text-3xl font-bold text-primary mb-4 border-b pb-2">ĐỒ ÁN THAM GIA</h3>
+            <ul class="list-disc list-inside space-y-4 pl-4 text-lg">
+                <li class="cv-item text-yellow-400">Python: Population.</li>
+                <li class="cv-item text-yellow-400">Xử lý tín hiệu lọc nhiễu âm thanh.</li>
+                <li class="cv-item text-yellow-400">Đánh giá chất lượng sản phẩm sử dụng máy học.</li>
+                <li class="cv-item text-yellow-400">Lắp ráp mô hình  cảm biến chuyển động bằng radar.</li>
+                <li class="cv-item text-yellow-400">Ứng dụng mạch đếm số vào đồ án hệ thống số cho đồng hồ điện tử.</li>
+            </ul>
+        </div>
+
+        
+</section>
+
+
+        
+       <!-- PHẦN 4: DỰ ÁN TÍCH HỢP API -->
+<section id="du-an-api" class="py-20 text-center">
+
+  <!-- Nút mở nội dung -->
+  <button id="toggle-api-btn"
+    class="bg-yellow-400 text-black font-bold px-6 py-3 rounded-lg shadow-lg hover:bg-yellow-300 transition duration-300">
+    🚀 Dự Án Tích Hợp API, dự án khác và liên hệ
+  </button>
+
+  <!-- Nội dung ẩn/hiện -->
+  <div id="api-content" class="hidden mt-12">
+    <h2 class="text-4xl font-bold text-center mb-12 border-b-4 border-primary inline-block pb-2">
+      Dự Án Tích Hợp API 
+    </h2>
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1: POKEMON API -->
+      <div id="pikachu-card"
+        class="card p-6 rounded-xl shadow-lg border-2 border-yellow-400/50 bg-yellow-900/10 text-center transition duration-300">
+        <h3 class="text-2xl font-bold text-yellow-400 mb-4">POKEAPI: PIKACHU</h3>
+        <div id="pikachu-data">
+          <div class="flex justify-center items-center h-48">
+            <svg class="animate-spin h-8 w-8 text-yellow-400" xmlns="https://pokeapi.co/api/v2/pokemon/pikachu" fill="none"
+              viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor"
+                stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor"
+                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 
+                1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            <p class="text-gray-400 ml-3">Đang tải dữ liệu...</p>
+          </div>
+        </div>
+        <button id="toggle-shiny-button"
+          class="mt-4 px-4 py-2 bg-yellow-600 text-white font-semibold rounded-lg shadow-md hover:bg-yellow-700 transition duration-300 w-full">
+          Xem Shiny
+        </button>
+        <p class="text-sm text-gray-500 mt-4">Nguồn: https://pokeapi.co/api/v2/pokemon/pikachu</p>
+      </div>
+      <script>
+  // === LẤY DỮ LIỆU PIKACHU TỪ API ===
+  async function fetchPikachuData() {
+    const apiUrl = "https://pokeapi.co/api/v2/pokemon/pikachu";
+    const container = document.getElementById("pikachu-data");
+
+    try {
+      const response = await fetch(apiUrl);
+      if (!response.ok) throw new Error("Không thể tải dữ liệu từ API");
+      const data = await response.json();
+
+      // Lấy thông tin cơ bản
+      const name = data.name.toUpperCase();
+      const imgDefault = data.sprites.front_default;
+      const imgShiny = data.sprites.front_shiny;
+      const height = (data.height / 10).toFixed(1); // m
+      const weight = (data.weight / 10).toFixed(1); // kg
+      const types = data.types.map(t => t.type.name).join(", ");
+
+      // Tạo nội dung HTML hiển thị
+      container.innerHTML = `
+        <img id="pikachu-img" src="${imgDefault}" 
+             alt="Pikachu" class="mx-auto w-40 h-40 mb-4 drop-shadow-lg transition duration-300">
+        <p class="text-yellow-400 font-bold text-xl mb-2">${name}</p>
+        <p class="text-black-300">Chiều cao: ${height} m</p>
+        <p class="text-black-300">Cân nặng: ${weight} kg</p>
+        <p class="text-black-300">Hệ: ${types}</p>
+      `;
+
+      // Xử lý nút "Xem Shiny"
+      const toggleButton = document.getElementById("toggle-shiny-button");
+      const pikachuImg = document.getElementById("pikachu-img");
+      let isShiny = false;
+
+      toggleButton.addEventListener("click", () => {
+        isShiny = !isShiny;
+        pikachuImg.src = isShiny ? imgShiny : imgDefault;
+        toggleButton.textContent = isShiny ? "Xem Thường" : "Xem Shiny";
+      });
+    } catch (error) {
+      container.innerHTML = `<p class="text-red-500"> Lỗi khi tải dữ liệu: ${error.message}</p>`;
+    }
+  }
+
+  // Gọi hàm khi trang tải
+  document.addEventListener("DOMContentLoaded", fetchPikachuData);
+</script>
+
+
+      <!-- Card 2: EXCHANGE RATE API -->
+      <div id="exchange-rate-card"
+        class="card p-6 rounded-xl shadow-lg border-2 border-green-400/50 bg-green-900/10 text-center transition duration-300">
+        <h3 class="text-2xl font-bold text-green-400 mb-4">CHUYỂN ĐỔI TỶ GIÁ</h3>
+        <div id="exchange-rate-data" class="flex flex-col gap-4">
+          <div id="current-rate-display"
+  class="bg-green-700/30 p-2 rounded-lg text-sm font-medium text-white">
+  Đang tải tỷ giá...
+</div>
+
+
+          <div class="flex flex-col items-start w-full">
+            <label for="usd-input" class="text-sm font-medium mb-1 text-white-300">Nhập USD:</label>
+            <div class="relative w-full">
+              <input type="text" id="usd-input"
+                class="w-full px-4 py-2 border border-gray-600 rounded-lg focus:ring-green-400 focus:border-green-400 bg-gray-700 text-white text-lg pr-12"
+                value="1" min="0" step="0.01" placeholder="Số tiền USD">
+              <span
+                class="absolute right-3 top-1/2 transform -translate-y-1/2 text-green-400 font-bold">USD</span>
+            </div>
+          </div>
+
+          <div class="text-2xl text-green-400 font-bold">&harr;</div>
+
+          <div class="flex flex-col items-start w-full">
+            <label for="vnd-input" class="block text-sm font-medium mb-1 text-white-300">Kết quả VND:</label>
+            <div class="relative w-full">
+              <input type="text" id="vnd-input"
+                class="w-full px-4 py-2 border border-gray-600 rounded-lg focus:ring-green-400 focus:border-green-400 bg-gray-700 text-white text-lg pr-12"
+                placeholder="Số tiền VND" readonly>
+              <span
+                class="absolute right-3 top-1/2 transform -translate-y-1/2 text-green-400 font-bold">VND</span>
+            </div>
+          </div>
+        </div>
+        <button id="refresh-rate-button"
+          class="mt-6 px-4 py-2 bg-green-500 text-white font-semibold rounded-lg shadow-md hover:bg-green-600 transition duration-300 w-full">
+          Làm mới tỷ giá
+        </button>
+        <p class="text-sm text-gray-500 mt-2">Nguồn: Exchangerate-API</p>
+      </div>
+     <script>
+async function fetchExchangeRate() {
+  const rateDisplay = document.getElementById("current-rate-display");
+  const usdInput = document.getElementById("usd-input");
+  const vndInput = document.getElementById("vnd-input");
+
+  const apiUrl = "https://open.er-api.com/v6/latest/USD"; // API miễn phí
+
+  try {
+    rateDisplay.textContent = "Đang tải tỷ giá...";
+    const response = await fetch(apiUrl);
+    if (!response.ok) throw new Error("Không thể kết nối API");
+
+    const data = await response.json();
+    const rate = data.rates.VND;
+
+    rateDisplay.textContent = `1 USD = ${rate.toLocaleString("vi-VN")} VND`;
+
+    // Hàm tính khi nhập USD
+    function updateVND() {
+      const usd = parseFloat(usdInput.value) || 0;
+      vndInput.value = (usd * rate).toLocaleString("vi-VN");
+    }
+
+    usdInput.addEventListener("input", updateVND);
+    updateVND();
+  } catch (error) {
+    rateDisplay.textContent = "Lỗi tải tỷ giá, thử lại sau.";
+    console.error(error);
+  }
+}
+
+//Gọi lần đầu khi trang tải
+document.addEventListener("DOMContentLoaded", () => {
+  fetchExchangeRate();
+
+  // Chỉ gắn sự kiện 1 lần duy nhất
+  const refreshBtn = document.getElementById("refresh-rate-button");
+  refreshBtn.addEventListener("click", fetchExchangeRate);
+});
+</script>
+
+
+
+      
+
+<script>
+  // JS bật/tắt phần Dự Án API
+  const toggleApiBtn = document.getElementById('toggle-api-btn');
+  const apiContent = document.getElementById('api-content');
+
+  toggleApiBtn.addEventListener('click', () => {
+    apiContent.classList.toggle('hidden');
+    toggleApiBtn.classList.toggle('bg-yellow-500');
+    toggleApiBtn.classList.toggle('text-black');
+  });
+</script>
+    </div>
+
+               
+
+        <!-- Phần 5: DỰ ÁN KHÁC -->
+<section id="du-an" class="py-20 bg-black text-yellow-400">
+    <h2 class="text-4xl font-bold text-center mb-12 border-b-4 border-yellow-500 inline-block pb-2">
+        Dự Án Khác
+    </h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto px-6">
+        <!-- Dự án 1 -->
+        <div class="card p-6 rounded-xl shadow-lg bg-[#1f1f1f] hover:bg-[#2a2a2a] hover:shadow-yellow-500/30 transition duration-300 transform hover:-translate-y-1">
+            <h3 class="text-2xl font-bold text-yellow-300 mb-2">1. Python: Population</h3>
+            <p class="text-yellow-100 mb-4">
+                Dự án sử dụng Python để vẽ các biểu đồ dân số (đường, tròn, cột) dựa trên dữ liệu Excel thống kê dân số.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="text-xs border border-yellow-400 text-yellow-300 px-2 py-0.5 rounded-md">Python</span>
+                <span class="text-xs border border-yellow-400 text-yellow-300 px-2 py-0.5 rounded-md">Phân tích dữ liệu</span>
+            </div>
+            <a href="#ho-so" class="text-yellow-400 hover:text-yellow-200 font-medium">
+                Xem chi tiết trong CV &rarr;
+            </a>
+        </div>
+
+        <!-- Dự án 2 -->
+        <div class="card p-6 rounded-xl shadow-lg bg-[#1f1f1f] hover:bg-[#2a2a2a] hover:shadow-yellow-500/30 transition duration-300 transform hover:-translate-y-1">
+            <h3 class="text-2xl font-bold text-yellow-300 mb-2">2. Xử lý tín hiệu lọc nhiễu âm thanh</h3>
+            <p class="text-yellow-100 mb-4">
+                Đồ án xử lý tín hiệu số để loại bỏ nhiễu trong âm thanh, nâng cao chất lượng đầu ra.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="text-xs border border-yellow-400 text-yellow-300 px-2 py-0.5 rounded-md">Xử lý tín hiệu</span>
+                <span class="text-xs border border-yellow-400 text-yellow-300 px-2 py-0.5 rounded-md">Điện tử</span>
+            </div>
+            <a href="#ho-so" class="text-yellow-400 hover:text-yellow-200 font-medium">
+                Xem chi tiết trong CV &rarr;
+            </a>
+        </div>
+
+        <!-- Dự án 3 -->
+        <div class="card p-6 rounded-xl shadow-lg bg-[#1f1f1f] hover:bg-[#2a2a2a] hover:shadow-yellow-500/30 transition duration-300 transform hover:-translate-y-1">
+            <h3 class="text-2xl font-bold text-yellow-300 mb-2">3. Web dự đoán chất lượng sản phẩm</h3>
+            <p class="text-yellow-100 mb-4">
+                Ứng dụng Machine Learning dự đoán chất lượng và đánh giá sản phẩm dựa trên phản hồi khách hàng.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="text-xs border border-yellow-400 text-yellow-300 px-2 py-0.5 rounded-md">Machine Learning</span>
+                <span class="text-xs border border-yellow-400 text-yellow-300 px-2 py-0.5 rounded-md">Python</span>
+            </div>
+            <a href="#ho-so" class="text-yellow-400 hover:text-yellow-200 font-medium">
+                Xem chi tiết trong CV &rarr;
+            </a>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Phần 6: Liên Hệ -->
+        <section id="lien-he" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 border-b-4 border-secondary inline-block pb-2">Liên Hệ</h2>
+
+            <div class="max-w-xl mx-auto card p-8 rounded-xl shadow-lg transition-colors duration-300">
+                <p class="text-lg text-center text-gray-400 mb-6">
+                    Hãy liên hệ với tôi qua email hoặc điện thoại để thảo luận về cơ hội làm việc hoặc hợp tác!
+                </p>
+                
+                <form action="#" method="POST" id="contact-form">
+                    <div class="mb-4">
+                        <label for="name" class="block text-sm font-medium mb-1">Tên của bạn</label>
+                        <input type="text" id="name" name="name" required
+                               class="w-full px-4 py-2 border border-gray-600 rounded-lg focus:ring-primary focus:border-primary bg-gray-700 text-white">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-sm font-medium mb-1">Email</label>
+                        <input type="email" id="email" name="email" required
+                               class="w-full px-4 py-2 border border-gray-600 rounded-lg focus:ring-primary focus:border-primary bg-gray-700 text-white">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-sm font-medium mb-1">Nội dung</label>
+                        <textarea id="message" name="message" rows="4" required
+                                  class="w-full px-4 py-2 border border-gray-600 rounded-lg focus:ring-primary focus:border-primary bg-gray-700 text-white"></textarea>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full px-6 py-3 bg-secondary text-white font-semibold rounded-lg shadow-md hover:bg-green-600 transition duration-300 transform hover:scale-[1.02]">
+                        Gửi Tin Nhắn
+                    </button>
+                    
+                    <p id="form-message" class="text-center mt-4 hidden text-green-500 font-medium"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer shadow-inner mt-12 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-gray-400">
+            <p>&copy; 2025 Phạm Bùi Quốc Thắng. Mọi quyền được bảo lưu.</p>
+        </div>
+    </footer>
+
+    <!-- Liên kết đến tệp JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>
